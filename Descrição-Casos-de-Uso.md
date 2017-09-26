@@ -30,4 +30,4 @@
 ### e)	O sistema emite a guia para pagamento do DAS.
 ## Validações e Restrições: O usuário deve selecionar uma das opções “Prestador de Serviço” ou “Venda de Mercadorias” para que o DAS possa ser emitido, caso não seja selecionada uma das opções o sistema deverá apresentar uma mensagem de aviso que é necessário selecionar uma das opções. Para os meses em que não houver guia emitida os campos de valor apareceram em branco.
 
-
+![](https://github.com/SharaMedeiros/MeuEmpregado/blob/master/MeuEmpregado/img/DAS.png)
