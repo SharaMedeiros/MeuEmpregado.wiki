@@ -17,6 +17,8 @@
 
 ![](https://github.com/SharaMedeiros/MeuEmpregado/blob/master/MeuEmpregado/img/Tela%20Listar%20Sal%C3%A1rios.png)
 
+![](https://github.com/SharaMedeiros/MeuEmpregado/blob/master/MeuEmpregado/img/Tela%20Cadastrar%20Sal%C3%A1rio.png)
+
 # Especificação: Listar Guia de Imposto.
 ## Atores: Empreendedor.
 ## Pré-Condições: A guia que se deseja visualizar deverá já estar emitida.
