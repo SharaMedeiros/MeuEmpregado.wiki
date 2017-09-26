@@ -13,7 +13,9 @@
 ### c)	O usuário clica em salvar.
 ### d)	O sistema preenche a data final da vigência do penúltimo salário cadastrado, deixando somente o último salário sem a data final da vigência preenchida.
 ### e)	O sistema salva as informações preenchidas pelo usuário.
-## Validações e Restrições: Deve ser observado o período de vigência dos salários cadastrados para que não haja problema no momento da emissão do DAS para o cálculo do INSS. É necessário que o governo tenha divulgado o novo salário mínimo vigente para que o mesmo possa ser cadastrado no sistema. O valor em si do salário mínimo não poderá ser editado após ser cadastrado para evitar problemas no cálculo do valor do INSS que será apresentado no DAS
+## Validações e Restrições: Deve ser observado o período de vigência dos salários cadastrados para que não haja problema no momento da emissão do DAS para o cálculo do INSS. É necessário que o governo tenha divulgado o novo salário mínimo vigente para que o mesmo possa ser cadastrado no sistema. O valor em si do salário mínimo não poderá ser editado após ser cadastrado para evitar problemas no cálculo do valor do INSS que será apresentado no DAS.
+
+![](https://github.com/SharaMedeiros/MeuEmpregado/blob/master/MeuEmpregado/img/Tela%20Listar%20Sal%C3%A1rios.png)
 
 # Especificação: Listar Guia de Imposto.
 ## Atores: Empreendedor.
