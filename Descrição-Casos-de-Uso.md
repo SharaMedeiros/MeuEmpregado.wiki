@@ -4,8 +4,8 @@
 ## Atores: Empreendedor.
 ## Pré-Condições: Ter o salário cadastrado no sistema.
 ## Fluxo Principal:
-### 1 – O usuário seleciona a opção listar salário.
-### 2 – O sistema apresenta a lista com os salários que foram cadastrados.
+#### 1 – O usuário seleciona a opção listar salário.
+#### 2 – O sistema apresenta a lista com os salários que foram cadastrados.
 ### 3 – O usuário consulta a listagem com as informações.
 ## Fluxo Alternativo: Salário atual não cadastrado.
 ### a)	O usuário seleciona a opção de cadastrar um novo salário mínimo.
