@@ -6,4 +6,6 @@ Definição Diagrama de Classes:"O diagrama de classe é parte central da UML. E
 
 ![](https://github.com/SharaMedeiros/MeuEmpregado/blob/master/MeuEmpregado/img/DC.png)
 
+Definição DC: "O diagrama de caso de uso descreve a funcionalidade proposta para um novo sistema que será projetado, é uma excelente ferramenta para o levantamento dos requisitos funcionais do sistema."
+
 ![](https://github.com/SharaMedeiros/MeuEmpregado/blob/master/MeuEmpregado/img/Diagrama%20de%20Casos%20de%20Uso.jpg)
